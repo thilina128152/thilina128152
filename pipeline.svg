@@ -35,5 +35,5 @@
 
   <rect x="660" y="52" width="152" height="72" rx="8" fill="#161B22" stroke="#2EA043"/>
   <text x="676" y="80" fill="#3FB950" font-family="system-ui, sans-serif" font-size="13" font-weight="700">04. Cloud Live</text>
-  <text x="676" y="102" fill="#C9D1D9" font-family="ui-monospace, monospace" font-size="12">Cloud</text>
+  <text x="676" y="102" fill="#C9D1D9" font-family="ui-monospace, monospace" font-size="12">Cloud Platform</text>
 </svg>
