@@ -1,28 +1,33 @@
-<!-- Cloud & Infrastructure Header (Azure Cyan & Deep Slate) -->
+<!-- Cloud Architecture Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:020617,50:0c4a6e,100:0284c7&height=190&section=header&text=THILINA%20KAUSHALYA&fontSize=38&fontColor=38bdf8&fontAlignY=40&desc=CLOUD%20INFRASTRUCTURE%20%E2%80%A2%20CI%2FCD%20AUTOMATION%20%E2%80%A2%20DEVOPS&descAlignY=63&descSize=14&descColor=f8fafc" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=slice&color=0:020617,50:0c4a6e,100:0284c7&height=200&section=header&text=THILINA%20KAUSHALYA&fontSize=38&fontColor=38bdf8&fontAlignY=42&desc=CLOUD%20INFRASTRUCTURE%20%E2%80%A2%20CI%2FCD%20AUTOMATION%20%E2%80%A2%20DEVOPS&descAlignY=64&descSize=14&descColor=f8fafc" width="100%" />
 </p>
 
-<!-- Deployment Status Badges -->
+<!-- Live GitHub Actions Badge + Action Endpoints -->
 <p align="center">
-  <img src="https://img.shields.io/badge/BUILD_PIPELINE-PASSING-020617?style=for-the-badge&labelColor=059669&color=0f172a" />
-  <img src="https://img.shields.io/badge/CLOUD_PLATFORM-MICROSOFT_AZURE-020617?style=for-the-badge&labelColor=0284c7&color=0f172a" />
-  <img src="https://img.shields.io/badge/FREELANCE-OPEN_FOR_GIGS-020617?style=for-the-badge&labelColor=2563eb&color=0f172a" />
+  <a href="https://github.com/thilina128152/thilina128152/actions/workflows/profile-ci.yml">
+    <img src="https://github.com/thilina128152/thilina128152/actions/workflows/profile-ci.yml/badge.svg" alt="Cloud Profile CI" />
+  </a>
+  <a href="https://www.fiverr.com/thilina_ku">
+    <img src="https://img.shields.io/badge/FIVERR-HIRE_FOR_DEVOPS-020617?style=flat-square&logo=fiverr&logoColor=10b981&labelColor=0f172a&color=059669" />
+  </a>
+  <a href="https://www.linkedin.com/in/thilina-kaushalya-269502339">
+    <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-020617?style=flat-square&logo=linkedin&logoColor=38bdf8&labelColor=0f172a&color=0284c7" />
+  </a>
+  <a href="https://medium.com/@thilinagamage128">
+    <img src="https://img.shields.io/badge/MEDIUM-DEVOPS_ARTICLES-020617?style=flat-square&logo=medium&logoColor=f8fafc&labelColor=0f172a&color=334155" />
+  </a>
+  <a href="mailto:thilinagamage128@gmail.com">
+    <img src="https://img.shields.io/badge/EMAIL-DIRECT_CONTACT-020617?style=flat-square&logo=gmail&logoColor=f87171&labelColor=0f172a&color=dc2626" />
+  </a>
 </p>
 
 ---
 
-### 🖥️ Deployment Manifest (`devops-config.yml`)
+### 🔄 Automated Delivery Architecture
 
-```yaml
-engineer:
-  name: Thilina Kaushalya
-  role: Cloud & DevOps Automation Specialist
-  status: Freelance Seller @ Fiverr | BICT (Hons) Undergraduate
-
-infrastructure:
-  cloud: [ Microsoft Azure, Azure Functions, Azure SQL, Vercel ]
-  cicd: [ GitHub Actions, Automated Testing, Zero-Downtime Deploys ]
-  containers: [ Docker, Linux Environments, Bash / Shell Scripting ]
-
-philosophy: "Automate repetitive tasks, containerize everything, ship reliably."
+```text
+  [ Git Push ] ──▶ [ GitHub Actions CI ] ──▶ [ Docker Build ] ──▶ [ Azure / Cloud Edge ]
+                         │                          │                      │
+                    Lint & Test              Container Registry       Zero-Downtime
+                    Verification             (Multi-Stage Image)     Live Deployment
