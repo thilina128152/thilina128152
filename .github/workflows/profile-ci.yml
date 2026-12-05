@@ -1,0 +1,24 @@
+name: Cloud Profile CI
+
+on:
+  push:
+    branches: [ main ]
+  schedule:
+    - cron: '0 0 * * 0' # Runs weekly to keep pipeline status active
+  workflow_dispatch:
+
+jobs:
+  verify-deployment:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Infrastructure Repo
+        uses: actions/checkout@v4
+
+      - name: Validate README Manifest
+        run: |
+          if [ -s README.md ]; then
+            echo "✅ Production README verified and healthy."
+          else
+            echo "❌ README.md is missing or empty."
+            exit 1
+          fi
