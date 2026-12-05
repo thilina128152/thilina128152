@@ -1,0 +1,39 @@
+<svg width="840" height="150" viewBox="0 0 840 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="840" height="150" rx="12" fill="#0D1117" stroke="#30363D" stroke-width="1.5"/>
+
+  <circle cx="28" cy="26" r="5" fill="#2EA043">
+    <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="42" y="30" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600">PRODUCTION PIPELINE • AUTOMATED CI/CD WORKFLOW</text>
+
+  <rect x="28" y="52" width="160" height="72" rx="8" fill="#161B22" stroke="#30363D"/>
+  <text x="44" y="80" fill="#58A6FF" font-family="system-ui, sans-serif" font-size="13" font-weight="700">01. Source</text>
+  <text x="44" y="102" fill="#C9D1D9" font-family="ui-monospace, monospace" font-size="12">Git Push / PR</text>
+
+  <line x1="188" y1="88" x2="236" y2="88" stroke="#388BFD" stroke-width="2" stroke-dasharray="4 4"/>
+  <circle cx="212" cy="88" r="3.5" fill="#58A6FF">
+    <animate attributeName="cx" values="192;232" dur="1.5s" repeatCount="indefinite"/>
+  </circle>
+
+  <rect x="236" y="52" width="168" height="72" rx="8" fill="#161B22" stroke="#388BFD"/>
+  <text x="252" y="80" fill="#58A6FF" font-family="system-ui, sans-serif" font-size="13" font-weight="700">02. CI Build &amp; Test</text>
+  <text x="252" y="102" fill="#C9D1D9" font-family="ui-monospace, monospace" font-size="12">GitHub Actions</text>
+
+  <line x1="404" y1="88" x2="452" y2="88" stroke="#388BFD" stroke-width="2" stroke-dasharray="4 4"/>
+  <circle cx="428" cy="88" r="3.5" fill="#58A6FF">
+    <animate attributeName="cx" values="408;448" dur="1.5s" repeatCount="indefinite"/>
+  </circle>
+
+  <rect x="452" y="52" width="160" height="72" rx="8" fill="#161B22" stroke="#30363D"/>
+  <text x="468" y="80" fill="#58A6FF" font-family="system-ui, sans-serif" font-size="13" font-weight="700">03. Containerize</text>
+  <text x="468" y="102" fill="#C9D1D9" font-family="ui-monospace, monospace" font-size="12">Docker Registry</text>
+
+  <line x1="612" y1="88" x2="660" y2="88" stroke="#2EA043" stroke-width="2" stroke-dasharray="4 4"/>
+  <circle cx="636" cy="88" r="3.5" fill="#3FB950">
+    <animate attributeName="cx" values="616;656" dur="1.5s" repeatCount="indefinite"/>
+  </circle>
+
+  <rect x="660" y="52" width="152" height="72" rx="8" fill="#161B22" stroke="#2EA043"/>
+  <text x="676" y="80" fill="#3FB950" font-family="system-ui, sans-serif" font-size="13" font-weight="700">04. Cloud Live</text>
+  <text x="676" y="102" fill="#C9D1D9" font-family="ui-monospace, monospace" font-size="12">Azure / Cloud</text>
+</svg>
