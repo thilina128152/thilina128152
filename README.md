@@ -1,16 +1,19 @@
-## Hi there 👋
+<!-- Top Wave Banner -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e1b4b,50:4c1d95,100:581c87&height=200&section=header&text=Thilina%20Kaushalya&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Business%20Intelligence%20%E2%80%A2%20Cloud%20%26%20DevOps%20%E2%80%A2%20Sri%20Lanka&descAlignY=58&descSize=16" width="100%" />
+</p>
 
-<!--
-**thilina128152/thilina128152** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<!-- Typing Animation -->
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=A855F7&center=true&vCenter=true&width=600&lines=%3E+BICT+Undergraduate+%40+Uva+Wellassa+University;%3E+Data+Analytics+%26+Power+BI+Developer;%3E+Cloud+%26+CI%2FCD+Automation+Freelancer" alt="Typing SVG" />
+</p>
 
-Here are some ideas to get you started:
+### 📊 Data & Cloud Profile
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+```yaml
+analyst:   Thilina Kaushalya
+focus:     Business Intelligence, Data Analytics & DevOps
+guild:     Freelancer @ Fiverr (CI/CD & Azure)
+education: BICT (Hons) Undergraduate - UWU
+perks:     [ Power BI, DAX, SQL, GitHub Actions, Azure, Docker ]
+motto:     "Turn raw data into clear decisions, and manual steps into pipelines."
