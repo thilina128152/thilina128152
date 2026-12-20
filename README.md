@@ -1,6 +1,19 @@
 ## Thilina Kaushalya
 **Cloud & DevOps Automation Specialist** · BICT (Hons) Undergraduate @ Uva Wellassa University
 
+## 🚀 Featured Projects
+
+- **[RAW — Location-Based Service Marketplace](https://github.com/UWU-Group12/location-based-service-marketplace)**  
+  Automated Flutter builds with GitHub Actions, deployed the React admin panel to Vercel, and configured Firebase Authentication and Firestore.
+- **[GameOn — Serverless Cloud Web Portal](https://github.com/thilina128152/Gameon)**  
+  Built a serverless feedback API with Azure Functions and Azure SQL.
+- **[MedUnity — Cloud Healthcare Platform](https://github.com/Shehan17/MedUnity)** · **4th place at HackMS 2026**  
+  Handled Azure deployment and CI/CD for an ASP.NET Core appointment platform backed by SQL Server.
+
+[Browse all public repositories](https://github.com/thilina128152?tab=repositories)
+
+---
+
 > 🟢 **Status:** Open for freelance CI/CD, Docker, and Azure deployment projects.  
 > 🔗 [**Fiverr Profile**](https://www.fiverr.com/thilina_ku) · [**LinkedIn**](https://www.linkedin.com/in/thilina-kaushalya-269502339) · [**Medium Blog**](https://medium.com/@thilinagamage128) · [**thilinagamage128@gmail.com**](mailto:thilinagamage128@gmail.com)
 
@@ -51,32 +64,3 @@
     </td>
   </tr>
 </table>
-
----
-
-### 🚀 Featured Cloud & Pipeline Projects
-
-<details open>
-  <summary><b>1. RAW — Location-Based Service Marketplace</b> &nbsp;<code>GitHub Actions</code> <code>Firebase</code> <code>Vercel</code></summary>
-  <br>
-  <ul>
-    <li>Built automated CI/CD pipelines for cross-platform Flutter mobile builds and instant React/Vite admin deployments on Vercel.</li>
-    <li>Configured Firebase Authentication and Firestore cloud backend services.</li>
-  </ul>
-</details>
-
-<details>
-  <summary><b>2. GameOn — Serverless Cloud Web Portal</b> &nbsp;<code>Azure Functions</code> <code>Azure SQL</code> <code>REST API</code></summary>
-  <br>
-  <ul>
-    <li>Engineered an event-driven serverless feedback API using Azure Functions connected to a managed Azure SQL database.</li>
-  </ul>
-</details>
-
-<details>
-  <summary><b>3. MedUnity — Cloud Healthcare Platform (4th Place @ HackMS 2026)</b> &nbsp;<code>Microsoft Azure</code> <code>ASP.NET Core</code> <code>SQL Server</code></summary>
-  <br>
-  <ul>
-    <li>Deployed a full-stack healthcare appointment management system on Microsoft Azure with cloud SQL Server storage.</li>
-  </ul>
-</details>
